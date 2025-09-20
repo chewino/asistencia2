@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Onest', sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 220 20% 98%;
+    --foreground: 225 25% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 225 25% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 25% 20%;
+    --primary: 210 40% 30%; /* Dark Blue from Logo */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 15% 94%;
+    --secondary-foreground: 225 25% 20%;
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 10% 45%;
+    --accent: 25 95% 55%; /* Orange from Logo */
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 210 40% 30%;
+    --chart-1: 210 40% 30%;
+    --chart-2: 25 95% 55%;
+    --chart-3: 195 75% 50%;
+    --chart-4: 30 80% 55%;
+    --chart-5: 0 75% 65%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 220 18% 11%;
+    --foreground: 210 20% 90%;
+    --card: 220 18% 13%;
+    --card-foreground: 210 20% 90%;
+    --popover: 220 18% 11%;
+    --popover-foreground: 210 20% 90%;
+    --primary: 210 40% 40%; /* Dark Blue from Logo */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 15% 20%;
+    --secondary-foreground: 210 20% 90%;
+    --muted: 220 15% 20%;
+    --muted-foreground: 215 15% 65%;
+    --accent: 25 95% 55%; /* Orange from Logo */
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 15% 25%;
+    --input: 220 15% 25%;
+    --ring: 210 40% 40%;
+    --chart-1: 210 40% 40%;
+    --chart-2: 25 95% 55%;
+    --chart-3: 195 75% 50%;
+    --chart-4: 30 80% 55%;
+    --chart-5: 0 75% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-hidden {
+    display: none;
+  }
+  .printable-report {
+    display: block !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+  }
+  .main-content {
+     padding: 0 !important;
+     margin: 0 !important;
+  }
+}
